@@ -19,11 +19,12 @@ All paths are relative, so the site also works on a custom domain.
 `index.html` is generated from the Terms and Conditions docx:
 
     python3 tools/build_terms.py "Sagsmaa — Terms and Conditions (Draft).docx" tools/terms-template.html index.html
+    python3 tools/fill_values.py index.html privacy/index.html
 
 Change the layout in `tools/terms-template.html`, the text in the docx. Small text fixes can also be made directly in `index.html`, but they are overwritten the next time the script runs.
 
 ## Placeholders
-Text in yellow `[square brackets]` must be filled in before release, and both pages should be reviewed by a Mongolian lawyer.
+Text in yellow `[square brackets]` must be filled in before release. Known values (company name, address, contact) live in `tools/fill_values.py`; add new ones there and rerun it. Both pages should be reviewed by a Mongolian lawyer.
 
 ## Preview locally
     python3 -m http.server 8000
