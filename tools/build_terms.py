@@ -47,6 +47,39 @@ for style, is_list, text in paras:
         langs[cur].append((style, is_list, text))
 
 
+# ---- Content edits applied on top of the docx text -------------------------
+# Price sharing is not built yet: drop every part of the Terms that describes it.
+DROP_SECTIONS = ("Үнийн мэдээлэл хуваалцах", "Shared price information")
+DROP_ITEMS = ("[үнэ хуваалцах боломж нэвтэрсний дараа:]", "[once price sharing exists:]")
+TEXT_EDITS = [
+    (r"\s*\[Үнэ хуваалцах боломж нэвтэрсний дараа:\].*?лавлагаа болгон харуулна\.", ""),
+    (r"\s*\[Once price sharing exists:\].*?for reference only\.", ""),
+    (r"хэрэглэгчийн эрх, үнэ хуваалцах зэрэг", "хэрэглэгчийн эрх зэрэг"),
+    (r"when we add accounts, price sharing or other features", "when we add accounts or other features"),
+]
+
+
+def apply_edits(items):
+    out, dropping, n = [], False, 0
+    for style, is_list, text in items:
+        if style == "Heading2":
+            dropping = any(t in text for t in DROP_SECTIONS)
+            if dropping:
+                continue
+            m = re.match(r"^\d+\.\s*(.*)$", text)
+            if m:  # renumber the sections that are left
+                n += 1
+                text = f"{n}. {m.group(1)}"
+        if dropping:
+            continue
+        if is_list and text.startswith(DROP_ITEMS):
+            continue
+        for pattern, repl in TEXT_EDITS:
+            text = re.sub(pattern, repl, text)
+        out.append((style, is_list, text))
+    return out
+
+
 def render(lang, items):
     toc, body = [], []
     note, dates = "", ""
@@ -103,7 +136,7 @@ def render(lang, items):
 
 tpl = open(template, encoding="utf-8").read()
 for lang in ("mn", "en"):
-    toc, body, note, dates = render(lang, langs[lang])
+    toc, body, note, dates = render(lang, apply_edits(langs[lang]))
     # Split "Effective date ... Last updated ..." onto a separator
     dates = re.sub(r"\s+(<strong>(Сүүлд|Last))", r" · \1", dates)
     tpl = (tpl.replace(f"{{{{TOC_{lang}}}}}", toc)
