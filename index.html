@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Үйлчилгээний нөхцөл · Terms and Conditions · Sagsmaa</title>
+  <meta name="description" content="Сагсмаа аппын үйлчилгээний нөхцөл. Terms and Conditions for the Sagsmaa shopping list app.">
+
+  <!-- Relative paths so the site works at <org>.github.io/<repo>/ and on a custom domain -->
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#FFD23F">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Сагсмаа · Үйлчилгээний нөхцөл">
+  <meta property="og:description" content="Сагсмаа аппын үйлчилгээний нөхцөл · Sagsmaa Terms and Conditions">
+  <meta property="og:image" content="og-image-1200x630.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Pick language before paint: ?lang=en or #en-… wins, then saved choice, else Mongolian.
+    (function () {
+      var q = new URLSearchParams(location.search).get("lang");
+      var h = location.hash.indexOf("#en") === 0 ? "en" : location.hash.indexOf("#mn") === 0 ? "mn" : null;
+      var saved = null; try { saved = localStorage.getItem("sagsmaa-lang"); } catch (e) {}
+      var lang = q === "en" || q === "mn" ? q : h || saved || "mn";
+      document.documentElement.lang = lang;
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main"><span data-lang="mn">Агуулга руу шилжих</span><span data-lang="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="topbar">
+        <a class="brand" href="./" aria-label="Sagsmaa">
+          <img src="assets/img/sagsmaa-logo-horizontal-dark-text.svg" alt="Sagsmaa" width="196" height="52">
+        </a>
+        <div class="lang-switch" role="group" aria-label="Хэл / Language">
+          <button type="button" data-set-lang="mn" lang="mn">МН</button>
+          <button type="button" data-set-lang="en" lang="en">EN</button>
+        </div>
+      </div>
+      <div class="hero">
+        <div data-lang="mn" lang="mn">
+          <span class="eyebrow">Төсөл</span>
+          <h1>Үйлчилгээний нөхцөл</h1>
+          <p class="meta"><strong>Хүчин төгөлдөр болсон огноо:</strong> <span class="ph">[ОООО.СС.ӨӨ]</span> · <strong>Сүүлд шинэчилсэн:</strong> <span class="ph">[ОООО.СС.ӨӨ]</span></p>
+        </div>
+        <div data-lang="en" lang="en">
+          <span class="eyebrow">Draft</span>
+          <h1>Terms and Conditions</h1>
+          <p class="meta"><strong>Effective date:</strong> <span class="ph">[DD Month YYYY]</span> · <strong>Last updated:</strong> <span class="ph">[DD Month YYYY]</span></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Table of contents">
+      <div data-lang="mn" lang="mn">
+        <h2>Агуулга</h2>
+        <ol>
+<li><a href="#mn-1">Энэхүү нөхцөлийн тухай</a></li>
+<li><a href="#mn-2">Сагсмаа юу хийдэг вэ</a></li>
+<li><a href="#mn-3">Бүртгэл шаардлагагүй</a></li>
+<li><a href="#mn-4">Ашиглалтын статистик (Firebase Analytics)</a></li>
+<li><a href="#mn-5">Мэдэгдэл (Firebase Cloud Messaging)</a></li>
+<li><a href="#mn-6">Зөвшөөрөл ба мэдээллийг Монгол Улсаас гадагш дамжуулах</a></li>
+<li><a href="#mn-7">Мэдээлэл хадгалах хугацаа ба устгах</a></li>
+<li><a href="#mn-8">Үнийн мэдээлэл хуваалцах (ирээдүйн боломж)</a></li>
+<li><a href="#mn-9">Хориглох үйлдэл</a></li>
+<li><a href="#mn-10">Оюуны өмч</a></li>
+<li><a href="#mn-11">Үнэ ба мэдээллийн үнэн зөв байдал</a></li>
+<li><a href="#mn-12">Баталгаа ба хариуцлагын хязгаарлалт</a></li>
+<li><a href="#mn-13">Гуравдагч этгээдийн үйлчилгээ ба апп дэлгүүр</a></li>
+<li><a href="#mn-14">Хүүхэд</a></li>
+<li><a href="#mn-15">Нөхцөлд өөрчлөлт оруулах</a></li>
+<li><a href="#mn-16">Ашиглалтыг зогсоох</a></li>
+<li><a href="#mn-17">Хамаарах хууль ба маргаан шийдвэрлэх</a></li>
+<li><a href="#mn-18">Холбоо барих</a></li>
+        </ol>
+      </div>
+      <div data-lang="en" lang="en">
+        <h2>On this page</h2>
+        <ol>
+<li><a href="#en-1">About these Terms</a></li>
+<li><a href="#en-2">What Sagsmaa does</a></li>
+<li><a href="#en-3">No account required</a></li>
+<li><a href="#en-4">Usage analytics (Firebase Analytics)</a></li>
+<li><a href="#en-5">Notifications (Firebase Cloud Messaging)</a></li>
+<li><a href="#en-6">Consent and data transfer outside Mongolia</a></li>
+<li><a href="#en-7">Data retention and deletion</a></li>
+<li><a href="#en-8">Shared price information (future feature)</a></li>
+<li><a href="#en-9">Acceptable use</a></li>
+<li><a href="#en-10">Intellectual property</a></li>
+<li><a href="#en-11">Prices and information accuracy</a></li>
+<li><a href="#en-12">Disclaimer and limitation of liability</a></li>
+<li><a href="#en-13">Third-party services and app stores</a></li>
+<li><a href="#en-14">Children</a></li>
+<li><a href="#en-15">Changes to these Terms</a></li>
+<li><a href="#en-16">Termination</a></li>
+<li><a href="#en-17">Governing law and disputes</a></li>
+<li><a href="#en-18">Contact</a></li>
+        </ol>
+      </div>
+    </nav>
+
+    <main id="main" class="content">
+      <article data-lang="mn" lang="mn">
+        <p class="notice"><strong>Төсөл:</strong> <span class="ph">[Дөрвөлжин хаалтан]</span> доторх зүйлсийг нийтлэхээс өмнө бөглөнө. Нийтлэхээс өмнө Монгол Улсын хуульчаар хянуулна уу.</p>
+<section id="mn-1">
+<h2><span class="num">1</span> Энэхүү нөхцөлийн тухай</h2>
+<p>Энэхүү Үйлчилгээний нөхцөл ("Нөхцөл") нь Монгол Улсад <span class="ph">[регистрийн дугаар]</span> дугаартай бүртгэлтэй, <span class="ph">[хаяг]</span>, Улаанбаатар хотод байрлах <span class="ph">[Компанийн албан ёсны нэр]</span> ("бид")-ээс санал болгож буй Сагсмаа гар утасны аппликейшн ("Сагсмаа", "Апп")-ыг ашиглахтай холбоотой харилцааг зохицуулна.</p>
+<p>Та Аппыг татаж авах, суулгах эсвэл ашигласнаар энэхүү Нөхцөлийг хүлээн зөвшөөрсөнд тооцно. Зөвшөөрөхгүй бол Аппыг ашиглахгүй байж, төхөөрөмжөөсөө устгана уу.</p>
+<p>Энэхүү Нөхцөл монгол, англи хэлээр байна. Хоёр хувилбарын хооронд зөрүү гарвал монгол хэл дээрх хувилбарыг баримтална.</p>
+</section>
+<section id="mn-2">
+<h2><span class="num">2</span> Сагсмаа юу хийдэг вэ</h2>
+<p>Сагсмаа бол худалдан авах зүйлсийн жагсаалт хөтлөх апп юм. Та дараах боломжтой:</p>
+<ul>
+<li>нэр, огноо (заавал биш) бүхий шалгах жагсаалт хэлбэрээр худалдан авалтын жагсаалт үүсгэх;</li>
+<li>худалдан авсан бараа бүрийн нэгжийн үнэ, нийт үнийг тэмдэглэх;</li>
+<li>үнийн валютыг сонгох (анхдагчаар төгрөг).</li>
+</ul>
+<p>Аппыг үнэ төлбөргүй ашиглана. Бид аппын боломжуудыг хэдийд ч нэмэх, өөрчлөх, хасах эрхтэй.</p>
+</section>
+<section id="mn-3">
+<h2><span class="num">3</span> Бүртгэл шаардлагагүй</h2>
+<p>Апп одоогоор бүртгүүлэх, нэвтрэх, хэрэглэгчийн эрх үүсгэхийг шаардахгүй. Аппыг ашиглахын тулд бид таны нэр, утасны дугаар, и-мэйл хаяг болон таныг шууд тодорхойлох бусад мэдээллийг асуухгүй.</p>
+<p>Бүртгэл байхгүй тул:</p>
+<ul>
+<li>таны жагсаалт, үнийн мэдээлэл зөвхөн <strong>таны төхөөрөмж дээр</strong> хадгалагдана;</li>
+<li>та Аппыг устгах, төхөөрөмжөө анхны төлөвт оруулах буюу гээх, эсвэл аппын өгөгдлийг цэвэрлэвэл бид таны жагсаалтыг сэргээх боломжгүй;</li>
+<li>төхөөрөмж болон түүн дээрх өгөгдлийнхөө аюулгүй байдлыг та өөрөө хариуцна.</li>
+</ul>
+</section>
+<section id="mn-4">
+<h2><span class="num">4</span> Ашиглалтын статистик (Firebase Analytics)</h2>
+<p>Сагсмааг хэдэн хүн суулгаж, ашиглаж байгааг ойлгох, Аппыг сайжруулах зорилгоор бид Google LLC-ийн үйлчилгээ болох Google Analytics for Firebase-ийг ашигладаг.</p>
+<p>Энэ үйлчилгээ таныг шууд тодорхойлохгүй техникийн болон ашиглалтын дараах мэдээллийг цуглуулна:</p>
+<ul>
+<li>Аппыг суулгах үед үүсэх санамсаргүй таних дугаар (app-instance ID);</li>
+<li>суулгалт, анхны нээлт, Апп нээсэн тоо, сешн болон түүний үргэлжлэх хугацаа;</li>
+<li>үзсэн дэлгэц, аппын доторх үйлдэл (жишээ нь "жагсаалт үүсгэсэн", "бараа тэмдэглэсэн");</li>
+<li>төхөөрөмжийн загвар, үйлдлийн систем ба хувилбар, Аппын хувилбар, хэл;</li>
+<li>далдалсан IP хаягаас тодорхойлсон ойролцоо байршил (улс, хотын түвшинд).</li>
+</ul>
+<p>Бид статистикийн үйлчилгээгээр таны жагсаалтын агуулга, барааны нэр, үнийг <strong>цуглуулдаггүй</strong>. <span class="ph">[Зар сурталчилгааны ID-г идэвхгүй болгосон бол: Бид зар сурталчилгааны таних дугаар цуглуулахыг идэвхгүй болгосон.]</span></p>
+<p>Бид энэ мэдээллийг зөвхөн суулгалт, идэвхтэй хэрэглэгчийн тоог тоолох, аль боломжийг ашиглаж буйг мэдэх, алдаа засах, гүйцэтгэлийг сайжруулахад ашиглана. Бид энэ мэдээллийг худалдахгүй, зар сурталчилгаанд ашиглахгүй.</p>
+</section>
+<section id="mn-5">
+<h2><span class="num">5</span> Мэдэгдэл (Firebase Cloud Messaging)</h2>
+<p>Апп танд үе үе push мэдэгдэл илгээж болно. Жишээ нь сануулга, зөвлөгөө, шинэ боломжийн мэдээ, Аппын талаарх чухал мэдэгдэл. Мэдэгдлийг Firebase Cloud Messaging-ээр дамжуулах ба энэ үйлчилгээ таны төхөөрөмжид мэдэгдлийн токен оноодог.</p>
+<ul>
+<li>Анх ашиглах үед таны төхөөрөмж мэдэгдэл зөвшөөрөх эсэхийг асууна. Та татгалзаж болно.</li>
+<li>Та мэдэгдлийг төхөөрөмжийн тохиргоо <span class="ph">[болон Аппын тохиргоо]</span>-оос хэдийд ч асаах, унтраах боломжтой.</li>
+<li>Бид мэдэгдлийг цөөн бөгөөд хэрэгцээтэй байлгахыг зорьж, гуравдагч этгээдийн зар сурталчилгаа илгээхэд ашиглахгүй.</li>
+</ul>
+</section>
+<section id="mn-6">
+<h2><span class="num">6</span> Зөвшөөрөл ба мэдээллийг Монгол Улсаас гадагш дамжуулах</h2>
+<p>Firebase үйлчилгээг Google ажиллуулдаг тул 4, 5 дугаар хэсэгт заасан мэдээлэл Монгол Улсаас гадна байрлах серверт боловсруулагдаж болно. Хүний хувийн мэдээлэл хамгаалах тухай хууль (2021)-д нийцүүлэн, та энэхүү Нөхцөлийг хүлээн зөвшөөрч <span class="ph">[анх нээх үеийн дэлгэц дээр "Зөвшөөрөх" товчийг дарснаар]</span> дээрх зорилгоор мэдээлэл цуглуулах, Монгол Улсаас гадагш дамжуулахыг зөвшөөрч байна.</p>
+<p>Та <span class="ph">[Аппын тохиргоонд "Ашиглалтын статистик"-ийг унтраах / Аппыг устгах]</span> болон мэдэгдлийг идэвхгүй болгох замаар зөвшөөрлөө хэдийд ч цуцалж болно. Зөвшөөрөл цуцлах нь өмнө нь хийгдсэн боловсруулалтад нөлөөлөхгүй.</p>
+<p>Дэлгэрэнгүйг манай Нууцлалын бодлого <span class="ph">[холбоос]</span> болон Firebase мэдээллийг хэрхэн боловсруулдаг талаарх Google-ийн мэдээллээс үзнэ үү.</p>
+</section>
+<section id="mn-7">
+<h2><span class="num">7</span> Мэдээлэл хадгалах хугацаа ба устгах</h2>
+<ul>
+<li><strong>Төхөөрөмж дээрх мэдээлэл</strong> (жагсаалт, үнэ, тохиргоо) таныг устгах эсвэл Аппыг устгах хүртэл төхөөрөмж дээр хадгалагдана.</li>
+<li><strong>Статистикийн мэдээлэл</strong> Firebase-д <span class="ph">[2 / 14]</span> сар хадгалагдаж, дараа нь автоматаар устгагдана.</li>
+<li><strong>Мэдэгдлийн токен</strong> Аппыг устгасны дараа хүчингүй болно.</li>
+</ul>
+<p>Таны app-instance ID-тай холбогдох статистикийн мэдээллийг устгуулахыг хүсвэл <span class="ph">[холбоо барих и-мэйл]</span>-ээр бидэнд хандана уу.</p>
+</section>
+<section id="mn-8">
+<h2><span class="num">8</span> Үнийн мэдээлэл хуваалцах (ирээдүйн боломж)</h2>
+<p>Аппын дараагийн хувилбарт нийтийн үнийн түүх бүрдүүлэхэд туслах зорилгоор барааны үнийг нэрээ нууцлан, сайн дураараа хуваалцах боломж нэмэгдэж магадгүй. Энэ боломж <strong>сонголттой бөгөөд анхдагчаар унтраалттай</strong> байна. Үүнийг нэвтрүүлэхээс өмнө бид энэхүү Нөхцөлийг шинэчилж, таны зөвшөөрлийг тусад нь авна. Хуваалцсан үнийн мэдээлэлд таны нэр, холбоо барих мэдээлэл орохгүй.</p>
+</section>
+<section id="mn-9">
+<h2><span class="num">9</span> Хориглох үйлдэл</h2>
+<p>Та дараах үйлдлийг хийхгүй байхыг зөвшөөрч байна:</p>
+<ul>
+<li>хуульд зөвшөөрснөөс бусад тохиолдолд Аппыг задлах, эх кодыг сэргээх, өөрчлөх;</li>
+<li>Аппыг хууль бус зорилгоор ашиглах;</li>
+<li>Апп эсвэл түүний ашигладаг үйлчилгээний хэвийн ажиллагаанд саад учруулах;</li>
+<li><span class="ph">[үнэ хуваалцах боломж нэвтэрсний дараа:]</span> худал, төөрөгдүүлсэн эсвэл зохисгүй мэдээлэл илгээх.</li>
+</ul>
+</section>
+<section id="mn-10">
+<h2><span class="num">10</span> Оюуны өмч</h2>
+<p>Апп, түүний "Сагсмаа" нэр, лого, дүрс тэмдэг, дизайн, код нь <span class="ph">[Компанийн албан ёсны нэр]</span>-ийн өмч бөгөөд холбогдох хуулиар хамгаалагдана. Бид танд өөрийн эзэмшиж буй эсвэл хяналтандаа байгаа төхөөрөмж дээр Аппыг хувийн, арилжааны бус зорилгоор ашиглах онцгой бус, шилжүүлэх боломжгүй, цуцлах боломжтой эрхийг олгож байна.</p>
+<p>Таны оруулсан жагсаалт, үнийн мэдээлэл таных хэвээр байна.</p>
+</section>
+<section id="mn-11">
+<h2><span class="num">11</span> Үнэ ба мэдээллийн үнэн зөв байдал</h2>
+<p>Таны оруулсан үнэ бол таны хувийн тэмдэглэл юм. <span class="ph">[Үнэ хуваалцах боломж нэвтэрсний дараа:]</span> Бусад хэрэглэгчээс ирсэн үнийн мэдээлэл олон нийтээс цугларсан тул буруу эсвэл хуучирсан байж болох бөгөөд зөвхөн лавлагаа болгон харуулна. Бид худалдагч биш бөгөөд аливаа дэлгүүрийн тогтоосон үнийг хариуцахгүй.</p>
+</section>
+<section id="mn-12">
+<h2><span class="num">12</span> Баталгаа ба хариуцлагын хязгаарлалт</h2>
+<p>Аппыг "байгаа байдлаар нь", "боломжтой үед нь" хүргэнэ. Монгол Улсын хуулиар зөвшөөрөгдөх хэмжээнд бид Апп алдаагүй эсвэл тасралтгүй ажиллана гэж баталгаа гаргахгүй бөгөөд таны төхөөрөмж дээр хадгалсан мэдээлэл алдагдах, эсвэл Аппыг ашигласнаас үүдэх шууд бус хохирлыг хариуцахгүй.</p>
+<p>Энэхүү Нөхцөл нь Монгол Улсын хэрэглэгчийн эрхийг хамгаалах хууль тогтоомжоор олгогдсон таны эрхийг хязгаарлахгүй.</p>
+</section>
+<section id="mn-13">
+<h2><span class="num">13</span> Гуравдагч этгээдийн үйлчилгээ ба апп дэлгүүр</h2>
+<p>Апп нь гуравдагч этгээдийн үйлчилгээ (Google Firebase)-нд тулгуурладаг бөгөөд Apple App Store болон Google Play-ээр түгээгддэг. Эдгээр үйлчилгээг ашиглахад тэдгээрийн өөрийн нөхцөл, бодлого мөн хамаарна. Apple болон Google нь Апп болон түүний агуулгыг хариуцахгүй.</p>
+</section>
+<section id="mn-14">
+<h2><span class="num">14</span> Хүүхэд</h2>
+<p>Апп нь нийтэд зориулсан хэрэгсэл бөгөөд <span class="ph">[13]</span>-аас доош насны хүүхдэд чиглээгүй. Бид хүүхдийн хувийн мэдээллийг санаатайгаар цуглуулдаггүй.</p>
+</section>
+<section id="mn-15">
+<h2><span class="num">15</span> Нөхцөлд өөрчлөлт оруулах</h2>
+<p>Бид хэрэглэгчийн эрх, үнэ хуваалцах зэрэг шинэ боломж нэмэх үед энэхүү Нөхцөлийг үе үе шинэчилж болно. Шинэчилсэн Нөхцөлийг Аппад болон <span class="ph">[нөхцөлийн холбоос]</span>-д нийтэлж, "Сүүлд шинэчилсэн" огноог өөрчилнө. Өөрчлөлт томоохон эсвэл шинэ зөвшөөрөл шаардах бол хүчин төгөлдөр болохоос өмнө Аппаар дамжуулан танд мэдэгдэнэ. Өөрчлөлт хүчин төгөлдөр болсны дараа Аппыг үргэлжлүүлэн ашиглах нь шинэчилсэн Нөхцөлийг хүлээн зөвшөөрсөнд тооцогдоно.</p>
+</section>
+<section id="mn-16">
+<h2><span class="num">16</span> Ашиглалтыг зогсоох</h2>
+<p>Та Аппыг устгаснаар хэдийд ч ашиглахаа зогсоож болно. Бид Апп эсвэл түүний аль нэг хэсгийг хэдийд ч түр болон бүрмөсөн зогсоох эрхтэй.</p>
+</section>
+<section id="mn-17">
+<h2><span class="num">17</span> Хамаарах хууль ба маргаан шийдвэрлэх</h2>
+<p>Энэхүү Нөхцөлд Монгол Улсын хууль тогтоомж үйлчилнэ. Аливаа маргааныг эхлээд эв зүйгээр шийдвэрлэхийг хичээнэ. Шийдвэрлэж чадаагүй тохиолдолд Монгол Улсын харьяалах шүүхээр <span class="ph">[эсвэл: Монголын Олон Улсын болон Үндэсний Арбитрын Төвөөр]</span> шийдвэрлүүлнэ.</p>
+</section>
+<section id="mn-18">
+<h2><span class="num">18</span> Холбоо барих</h2>
+<p>Асуулт, хүсэлт, мэдээлэл устгуулах хүсэлтээ дараах хаягаар илгээнэ үү:</p>
+<ul>
+<li><strong>И-мэйл:</strong> <span class="ph">[холбоо барих и-мэйл]</span></li>
+<li><strong>Facebook:</strong> <span class="ph">[Сагсмаа Facebook хуудасны холбоос]</span></li>
+<li><strong>Хаяг:</strong> <span class="ph">[хаяг]</span>, Улаанбаатар, Монгол Улс</li>
+</ul>
+</section>
+        <a class="back-to-top" href="#top">↑ Дээш буцах</a>
+      </article>
+      <article data-lang="en" lang="en">
+        <p class="notice"><strong>Draft status:</strong> Static Terms and Conditions for Sagsmaa v1 (no account registration; Firebase Analytics and Firebase Cloud Messaging enabled). Items in <span class="ph">[square brackets]</span> are placeholders to fill in before publishing. This draft is not legal advice; have it reviewed by a Mongolian lawyer before release.</p>
+<section id="en-1">
+<h2><span class="num">1</span> About these Terms</h2>
+<p>These Terms and Conditions ("Terms") govern your use of the Sagsmaa mobile application ("Sagsmaa", "the App"), provided by <span class="ph">[Company legal name]</span>, registered in Mongolia under registration number <span class="ph">[number]</span>, with its address at <span class="ph">[address]</span>, Ulaanbaatar, Mongolia ("we", "us", "our").</p>
+<p>By downloading, installing or using the App, you agree to these Terms. If you do not agree, please do not use the App and uninstall it from your device.</p>
+<p>These Terms are available in Mongolian and English. If the two versions differ, the Mongolian version prevails.</p>
+</section>
+<section id="en-2">
+<h2><span class="num">2</span> What Sagsmaa does</h2>
+<p>Sagsmaa is a to-buy (shopping) list app. It lets you:</p>
+<ul>
+<li>create shopping lists as checklists, optionally with a name and date;</li>
+<li>record the unit price and total price of items you buy;</li>
+<li>choose the currency used for prices (Mongolian tugrik by default).</li>
+</ul>
+<p>The App is provided free of charge. We may add, change or remove features at any time.</p>
+</section>
+<section id="en-3">
+<h2><span class="num">3</span> No account required</h2>
+<p>The App currently does not require registration, login, or an account. We do not ask for your name, phone number, email address or any other information that directly identifies you in order to use the App.</p>
+<p>Because there is no account:</p>
+<ul>
+<li>your lists and prices are stored <strong>locally on your device</strong>;</li>
+<li>we cannot recover your lists if you delete the App, reset or lose your device, or clear the App's data;</li>
+<li>you are responsible for keeping your device and its data safe.</li>
+</ul>
+</section>
+<section id="en-4">
+<h2><span class="num">4</span> Usage analytics (Firebase Analytics)</h2>
+<p>To understand how many people install and use Sagsmaa, and to improve the App, we use Google Analytics for Firebase, a service provided by Google LLC.</p>
+<p>This service collects anonymous or pseudonymous technical and usage information, such as:</p>
+<ul>
+<li>a random app-instance identifier created when the App is installed;</li>
+<li>installs, first launches, app opens, sessions and session length;</li>
+<li>screens viewed and in-app events (for example, "list created" or "item checked");</li>
+<li>device model, operating system and version, App version, and language;</li>
+<li>approximate location (country/city level) derived from a masked IP address.</li>
+</ul>
+<p>We do <strong>not</strong> use analytics to collect the contents of your lists, your item names or your prices. <span class="ph">[If the advertising ID is disabled in the build, keep this sentence: We have disabled the collection of the advertising identifier.]</span></p>
+<p>We use this information only to count installs and active users, find out which features are used, fix bugs and improve performance. We do not sell this information and do not use it for advertising.</p>
+</section>
+<section id="en-5">
+<h2><span class="num">5</span> Notifications (Firebase Cloud Messaging)</h2>
+<p>The App may occasionally send you push notifications, for example reminders, tips, news about new features, or important notices about the App. Notifications are delivered through Firebase Cloud Messaging, which assigns your device a notification token.</p>
+<ul>
+<li>On first use, your device will ask whether you allow notifications. You can refuse.</li>
+<li>You can turn notifications on or off at any time in your device settings <span class="ph">[and in the App's settings]</span>.</li>
+<li>We aim to keep notifications occasional and relevant, and will not use them to send third-party advertising.</li>
+</ul>
+</section>
+<section id="en-6">
+<h2><span class="num">6</span> Consent and data transfer outside Mongolia</h2>
+<p>Firebase services are operated by Google, and the data described in sections 4 and 5 may be processed on servers located outside Mongolia. In line with the Law of Mongolia on Personal Data Protection (2021), by accepting these Terms <span class="ph">[and tapping "Agree" on the first-launch screen]</span> you consent to this collection and to the transfer of this data outside Mongolia for the purposes described above.</p>
+<p>You may withdraw your consent at any time by <span class="ph">[turning off "Usage analytics" in the App's settings / uninstalling the App]</span> and by disabling notifications. Withdrawing consent does not affect processing that took place before it.</p>
+<p>For more detail, see our Privacy Policy at <span class="ph">[privacy policy URL]</span> and Google's information on how Firebase handles data.</p>
+</section>
+<section id="en-7">
+<h2><span class="num">7</span> Data retention and deletion</h2>
+<ul>
+<li><strong>Data on your device</strong> (lists, prices, settings) stays on your device until you delete it or uninstall the App.</li>
+<li><strong>Analytics data</strong> is kept by Firebase for <span class="ph">[2 / 14]</span> months, after which it is deleted automatically.</li>
+<li><strong>Notification tokens</strong> become invalid when you uninstall the App.</li>
+</ul>
+<p>You can ask us to delete analytics data linked to your app-instance identifier by contacting us at <span class="ph">[contact email]</span>.</p>
+</section>
+<section id="en-8">
+<h2><span class="num">8</span> Shared price information (future feature)</h2>
+<p>A future version of the App may let you voluntarily share item prices anonymously to help build public price history. This feature will be <strong>optional and off by default</strong>. Before it becomes available, we will update these Terms and ask for your consent separately. Shared price data will not include your name or contact details.</p>
+</section>
+<section id="en-9">
+<h2><span class="num">9</span> Acceptable use</h2>
+<p>You agree not to:</p>
+<ul>
+<li>reverse-engineer, decompile, or modify the App, except as permitted by law;</li>
+<li>use the App for any unlawful purpose;</li>
+<li>interfere with or disrupt the App or the services it relies on;</li>
+<li><span class="ph">[once price sharing exists:]</span> submit false, misleading or abusive information.</li>
+</ul>
+</section>
+<section id="en-10">
+<h2><span class="num">10</span> Intellectual property</h2>
+<p>The App, including its name "Sagsmaa", logo, icon, design and code, belongs to <span class="ph">[Company legal name]</span> and is protected by applicable law. We grant you a personal, non-exclusive, non-transferable, revocable licence to use the App on devices you own or control, for personal and non-commercial purposes.</p>
+<p>The lists and prices you enter belong to you.</p>
+</section>
+<section id="en-11">
+<h2><span class="num">11</span> Prices and information accuracy</h2>
+<p>Any prices you enter are your own records. <span class="ph">[Once price sharing exists:]</span> Price information shown from other users is crowdsourced, may be inaccurate or outdated, and is provided for reference only. We are not a seller and are not responsible for prices charged by any shop.</p>
+</section>
+<section id="en-12">
+<h2><span class="num">12</span> Disclaimer and limitation of liability</h2>
+<p>The App is provided "as is" and "as available". To the fullest extent permitted by Mongolian law, we do not guarantee that the App will be error-free or always available, and we are not liable for any loss of data stored on your device, or for indirect or consequential damages arising from your use of the App.</p>
+<p>Nothing in these Terms limits any rights you have under the mandatory consumer protection laws of Mongolia.</p>
+</section>
+<section id="en-13">
+<h2><span class="num">13</span> Third-party services and app stores</h2>
+<p>The App relies on third-party services (Google Firebase) and is distributed through the Apple App Store and Google Play. Your use of those services is also subject to their own terms and policies. Apple and Google are not responsible for the App or its content.</p>
+</section>
+<section id="en-14">
+<h2><span class="num">14</span> Children</h2>
+<p>The App is a general-audience tool and is not directed at children under <span class="ph">[13]</span>. We do not knowingly collect personal information from children.</p>
+</section>
+<section id="en-15">
+<h2><span class="num">15</span> Changes to these Terms</h2>
+<p>We may update these Terms from time to time, for example when we add accounts, price sharing or other features. We will post the updated Terms in the App and at <span class="ph">[terms URL]</span>, and update the "Last updated" date. Where changes are significant or require new consent, we will notify you in the App before they take effect. Continued use of the App after changes take effect means you accept the updated Terms.</p>
+</section>
+<section id="en-16">
+<h2><span class="num">16</span> Termination</h2>
+<p>You may stop using the App at any time by uninstalling it. We may suspend or discontinue the App, or any part of it, at any time.</p>
+</section>
+<section id="en-17">
+<h2><span class="num">17</span> Governing law and disputes</h2>
+<p>These Terms are governed by the laws of Mongolia. We will first try to resolve any dispute amicably. If that fails, disputes will be resolved by the competent courts of Mongolia <span class="ph">[or: by arbitration at the Mongolian International and National Arbitration Center]</span>.</p>
+</section>
+<section id="en-18">
+<h2><span class="num">18</span> Contact</h2>
+<p>Questions, requests, or data deletion requests:</p>
+<ul>
+<li><strong>Email:</strong> <span class="ph">[contact email]</span></li>
+<li><strong>Facebook:</strong> <span class="ph">[Sagsmaa Facebook page URL]</span></li>
+<li><strong>Address:</strong> <span class="ph">[address]</span>, Ulaanbaatar, Mongolia</li>
+</ul>
+</section>
+        <a class="back-to-top" href="#top">↑ Back to top</a>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="assets/img/sagsmaa-logo-horizontal-light-text.svg" alt="Sagsmaa" width="136" height="36">
+      <p>© <span id="year">2026</span> <span class="ph">[Company legal name]</span></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      var buttons = document.querySelectorAll("[data-set-lang]");
+      function apply(lang) {
+        root.lang = lang;
+        document.title = lang === "en"
+          ? "Terms and Conditions · Sagsmaa"
+          : "Үйлчилгээний нөхцөл · Сагсмаа";
+        buttons.forEach(function (b) {
+          b.setAttribute("aria-pressed", String(b.dataset.setLang === lang));
+        });
+        try { localStorage.setItem("sagsmaa-lang", lang); } catch (e) {}
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () {
+          apply(b.dataset.setLang);
+          var url = new URL(location.href);
+          url.searchParams.set("lang", b.dataset.setLang);
+          url.hash = "";
+          history.replaceState(null, "", url);
+        });
+      });
+      apply(root.lang === "en" ? "en" : "mn");
+
+      // Highlight the current section in the table of contents
+      if (!("IntersectionObserver" in window)) return;
+      var links = document.querySelectorAll(".toc a");
+      var byId = {};
+      links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          links.forEach(function (a) { a.classList.remove("active"); });
+          var link = byId[entry.target.id];
+          if (link) link.classList.add("active");
+        });
+      }, { rootMargin: "0px 0px -70% 0px" });
+      document.querySelectorAll("main section[id]").forEach(function (s) { observer.observe(s); });
+    })();
+  </script>
+</body>
+</html>
