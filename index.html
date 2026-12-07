@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="mn">
+<html lang="mn" data-title-mn="Үйлчилгээний нөхцөл · Сагсмаа" data-title-en="Terms and Conditions · Sagsmaa">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -43,6 +43,10 @@
         <a class="brand" href="./" aria-label="Sagsmaa">
           <img src="assets/img/sagsmaa-logo-horizontal-dark-text.svg" alt="Sagsmaa" width="196" height="52">
         </a>
+        <nav class="page-nav" aria-label="Pages">
+          <a href="./" aria-current="page"><span data-lang="mn">Нөхцөл</span><span data-lang="en">Terms</span></a>
+          <a href="privacy/" data-keep-lang><span data-lang="mn">Нууцлал</span><span data-lang="en">Privacy</span></a>
+        </nav>
         <div class="lang-switch" role="group" aria-label="Хэл / Language">
           <button type="button" data-set-lang="mn" lang="mn">МН</button>
           <button type="button" data-set-lang="en" lang="en">EN</button>
@@ -169,7 +173,7 @@
 <h2><span class="num">6</span> Зөвшөөрөл ба мэдээллийг Монгол Улсаас гадагш дамжуулах</h2>
 <p>Firebase үйлчилгээг Google ажиллуулдаг тул 4, 5 дугаар хэсэгт заасан мэдээлэл Монгол Улсаас гадна байрлах серверт боловсруулагдаж болно. Хүний хувийн мэдээлэл хамгаалах тухай хууль (2021)-д нийцүүлэн, та энэхүү Нөхцөлийг хүлээн зөвшөөрч <span class="ph">[анх нээх үеийн дэлгэц дээр "Зөвшөөрөх" товчийг дарснаар]</span> дээрх зорилгоор мэдээлэл цуглуулах, Монгол Улсаас гадагш дамжуулахыг зөвшөөрч байна.</p>
 <p>Та <span class="ph">[Аппын тохиргоонд "Ашиглалтын статистик"-ийг унтраах / Аппыг устгах]</span> болон мэдэгдлийг идэвхгүй болгох замаар зөвшөөрлөө хэдийд ч цуцалж болно. Зөвшөөрөл цуцлах нь өмнө нь хийгдсэн боловсруулалтад нөлөөлөхгүй.</p>
-<p>Дэлгэрэнгүйг манай Нууцлалын бодлого <span class="ph">[холбоос]</span> болон Firebase мэдээллийг хэрхэн боловсруулдаг талаарх Google-ийн мэдээллээс үзнэ үү.</p>
+<p>Дэлгэрэнгүйг манай <a href="privacy/" data-keep-lang>Нууцлалын бодлого</a> болон Firebase мэдээллийг хэрхэн боловсруулдаг талаарх Google-ийн мэдээллээс үзнэ үү.</p>
 </section>
 <section id="mn-7">
 <h2><span class="num">7</span> Мэдээлэл хадгалах хугацаа ба устгах</h2>
@@ -294,7 +298,7 @@
 <h2><span class="num">6</span> Consent and data transfer outside Mongolia</h2>
 <p>Firebase services are operated by Google, and the data described in sections 4 and 5 may be processed on servers located outside Mongolia. In line with the Law of Mongolia on Personal Data Protection (2021), by accepting these Terms <span class="ph">[and tapping "Agree" on the first-launch screen]</span> you consent to this collection and to the transfer of this data outside Mongolia for the purposes described above.</p>
 <p>You may withdraw your consent at any time by <span class="ph">[turning off "Usage analytics" in the App's settings / uninstalling the App]</span> and by disabling notifications. Withdrawing consent does not affect processing that took place before it.</p>
-<p>For more detail, see our Privacy Policy at <span class="ph">[privacy policy URL]</span> and Google's information on how Firebase handles data.</p>
+<p>For more detail, see our <a href="privacy/" data-keep-lang>Privacy Policy</a> and Google's information on how Firebase handles data.</p>
 </section>
 <section id="en-7">
 <h2><span class="num">7</span> Data retention and deletion</h2>
@@ -370,52 +374,14 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <img src="assets/img/sagsmaa-logo-horizontal-light-text.svg" alt="Sagsmaa" width="136" height="36">
+      <nav class="footer-links" aria-label="Legal">
+        <a href="./"><span data-lang="mn">Үйлчилгээний нөхцөл</span><span data-lang="en">Terms and Conditions</span></a>
+        <a href="privacy/" data-keep-lang><span data-lang="mn">Нууцлалын бодлого</span><span data-lang="en">Privacy Policy</span></a>
+      </nav>
       <p>© <span id="year">2026</span> <span class="ph">[Company legal name]</span></p>
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var root = document.documentElement;
-      document.getElementById("year").textContent = new Date().getFullYear();
-
-      var buttons = document.querySelectorAll("[data-set-lang]");
-      function apply(lang) {
-        root.lang = lang;
-        document.title = lang === "en"
-          ? "Terms and Conditions · Sagsmaa"
-          : "Үйлчилгээний нөхцөл · Сагсмаа";
-        buttons.forEach(function (b) {
-          b.setAttribute("aria-pressed", String(b.dataset.setLang === lang));
-        });
-        try { localStorage.setItem("sagsmaa-lang", lang); } catch (e) {}
-      }
-      buttons.forEach(function (b) {
-        b.addEventListener("click", function () {
-          apply(b.dataset.setLang);
-          var url = new URL(location.href);
-          url.searchParams.set("lang", b.dataset.setLang);
-          url.hash = "";
-          history.replaceState(null, "", url);
-        });
-      });
-      apply(root.lang === "en" ? "en" : "mn");
-
-      // Highlight the current section in the table of contents
-      if (!("IntersectionObserver" in window)) return;
-      var links = document.querySelectorAll(".toc a");
-      var byId = {};
-      links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          links.forEach(function (a) { a.classList.remove("active"); });
-          var link = byId[entry.target.id];
-          if (link) link.classList.add("active");
-        });
-      }, { rootMargin: "0px 0px -70% 0px" });
-      document.querySelectorAll("main section[id]").forEach(function (s) { observer.observe(s); });
-    })();
-  </script>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>

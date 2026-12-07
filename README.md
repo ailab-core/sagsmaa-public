@@ -1,17 +1,29 @@
 # Sagsmaa – public pages
 
-Static Terms and Conditions page for Sagsmaa, ready for GitHub Pages. No build step.
+Static legal pages for the Sagsmaa app, deployed with GitHub Pages. No build step needed to publish.
+Mongolian is the default language; visitors can switch to English (МН / EN), or link with `?lang=en`.
 
-- `index.html` – the Terms and Conditions page
-- `assets/css/style.css` – styles using the Sagsmaa brand colours
+| Page | Live URL | Source |
+| --- | --- | --- |
+| Terms and Conditions | https://ailab-core.github.io/sagsmaa-public/ | `index.html` (generated) |
+| Privacy Policy | https://ailab-core.github.io/sagsmaa-public/privacy/ | `privacy/index.html` (hand-written) |
+
+- `assets/css/style.css` – shared styles in the Sagsmaa brand colours
+- `assets/js/site.js` – language switch, footer year, table-of-contents highlight
 - `assets/img/` – logos; favicons, manifest and OG image sit at the root
 - `.github/workflows/pages.yml` – deploys on every push to `main`
 
-All paths are relative, so the site works at `https://<org>.github.io/<repo>/` and on a custom domain.
+All paths are relative, so the site also works on a custom domain.
 
-## Deploy
-1. Push to `main`.
-2. In the repo: Settings → Pages → Source: **GitHub Actions** (one time).
+## Editing the Terms page
+`index.html` is generated from the Terms and Conditions docx:
+
+    python3 tools/build_terms.py "Sagsmaa — Terms and Conditions (Draft).docx" tools/terms-template.html index.html
+
+Change the layout in `tools/terms-template.html`, the text in the docx. Small text fixes can also be made directly in `index.html`, but they are overwritten the next time the script runs.
+
+## Placeholders
+Text in yellow `[square brackets]` must be filled in before release, and both pages should be reviewed by a Mongolian lawyer.
 
 ## Preview locally
     python3 -m http.server 8000

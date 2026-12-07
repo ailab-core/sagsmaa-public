@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="mn" data-title-mn="Үйлчилгээний нөхцөл · Сагсмаа" data-title-en="Terms and Conditions · Sagsmaa">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Үйлчилгээний нөхцөл · Terms and Conditions · Sagsmaa</title>
+  <meta name="description" content="Сагсмаа аппын үйлчилгээний нөхцөл. Terms and Conditions for the Sagsmaa shopping list app.">
+
+  <!-- Relative paths so the site works at <org>.github.io/<repo>/ and on a custom domain -->
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#FFD23F">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Сагсмаа · Үйлчилгээний нөхцөл">
+  <meta property="og:description" content="Сагсмаа аппын үйлчилгээний нөхцөл · Sagsmaa Terms and Conditions">
+  <meta property="og:image" content="og-image-1200x630.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Pick language before paint: ?lang=en or #en-… wins, then saved choice, else Mongolian.
+    (function () {
+      var q = new URLSearchParams(location.search).get("lang");
+      var h = location.hash.indexOf("#en") === 0 ? "en" : location.hash.indexOf("#mn") === 0 ? "mn" : null;
+      var saved = null; try { saved = localStorage.getItem("sagsmaa-lang"); } catch (e) {}
+      var lang = q === "en" || q === "mn" ? q : h || saved || "mn";
+      document.documentElement.lang = lang;
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main"><span data-lang="mn">Агуулга руу шилжих</span><span data-lang="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="topbar">
+        <a class="brand" href="./" aria-label="Sagsmaa">
+          <img src="assets/img/sagsmaa-logo-horizontal-dark-text.svg" alt="Sagsmaa" width="196" height="52">
+        </a>
+        <nav class="page-nav" aria-label="Pages">
+          <a href="./" aria-current="page"><span data-lang="mn">Нөхцөл</span><span data-lang="en">Terms</span></a>
+          <a href="privacy/" data-keep-lang><span data-lang="mn">Нууцлал</span><span data-lang="en">Privacy</span></a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Хэл / Language">
+          <button type="button" data-set-lang="mn" lang="mn">МН</button>
+          <button type="button" data-set-lang="en" lang="en">EN</button>
+        </div>
+      </div>
+      <div class="hero">
+        <div data-lang="mn" lang="mn">
+          <span class="eyebrow">Төсөл</span>
+          <h1>Үйлчилгээний нөхцөл</h1>
+          <p class="meta">{{DATES_mn}}</p>
+        </div>
+        <div data-lang="en" lang="en">
+          <span class="eyebrow">Draft</span>
+          <h1>Terms and Conditions</h1>
+          <p class="meta">{{DATES_en}}</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Table of contents">
+      <div data-lang="mn" lang="mn">
+        <h2>Агуулга</h2>
+        <ol>
+{{TOC_mn}}
+        </ol>
+      </div>
+      <div data-lang="en" lang="en">
+        <h2>On this page</h2>
+        <ol>
+{{TOC_en}}
+        </ol>
+      </div>
+    </nav>
+
+    <main id="main" class="content">
+      <article data-lang="mn" lang="mn">
+        <p class="notice">{{NOTE_mn}}</p>
+{{BODY_mn}}
+        <a class="back-to-top" href="#top">↑ Дээш буцах</a>
+      </article>
+      <article data-lang="en" lang="en">
+        <p class="notice">{{NOTE_en}}</p>
+{{BODY_en}}
+        <a class="back-to-top" href="#top">↑ Back to top</a>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="assets/img/sagsmaa-logo-horizontal-light-text.svg" alt="Sagsmaa" width="136" height="36">
+      <nav class="footer-links" aria-label="Legal">
+        <a href="./"><span data-lang="mn">Үйлчилгээний нөхцөл</span><span data-lang="en">Terms and Conditions</span></a>
+        <a href="privacy/" data-keep-lang><span data-lang="mn">Нууцлалын бодлого</span><span data-lang="en">Privacy Policy</span></a>
+      </nav>
+      <p>© <span id="year">2026</span> <span class="ph">[Company legal name]</span></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

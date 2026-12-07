@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="mn" data-title-mn="Нууцлалын бодлого · Сагсмаа" data-title-en="Privacy Policy · Sagsmaa">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Нууцлалын бодлого · Privacy Policy · Sagsmaa</title>
+  <meta name="description" content="Сагсмаа аппын нууцлалын бодлого. Privacy Policy for the Sagsmaa shopping list app.">
+
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="theme-color" content="#FFD23F">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Сагсмаа · Нууцлалын бодлого">
+  <meta property="og:description" content="Сагсмаа аппын нууцлалын бодлого · Sagsmaa Privacy Policy">
+  <meta property="og:image" content="../og-image-1200x630.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>
+    // Pick language before paint: ?lang=en or #en-… wins, then saved choice, else Mongolian.
+    (function () {
+      var q = new URLSearchParams(location.search).get("lang");
+      var h = location.hash.indexOf("#en") === 0 ? "en" : location.hash.indexOf("#mn") === 0 ? "mn" : null;
+      var saved = null; try { saved = localStorage.getItem("sagsmaa-lang"); } catch (e) {}
+      var lang = q === "en" || q === "mn" ? q : h || saved || "mn";
+      document.documentElement.lang = lang;
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main"><span data-lang="mn">Агуулга руу шилжих</span><span data-lang="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="topbar">
+        <a class="brand" href="../" aria-label="Sagsmaa">
+          <img src="../assets/img/sagsmaa-logo-horizontal-dark-text.svg" alt="Sagsmaa" width="196" height="52">
+        </a>
+        <nav class="page-nav" aria-label="Pages">
+          <a href="../" data-keep-lang><span data-lang="mn">Нөхцөл</span><span data-lang="en">Terms</span></a>
+          <a href="./" aria-current="page"><span data-lang="mn">Нууцлал</span><span data-lang="en">Privacy</span></a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Хэл / Language">
+          <button type="button" data-set-lang="mn" lang="mn">МН</button>
+          <button type="button" data-set-lang="en" lang="en">EN</button>
+        </div>
+      </div>
+      <div class="hero">
+        <div data-lang="mn" lang="mn">
+          <span class="eyebrow">Төсөл</span>
+          <h1>Нууцлалын бодлого</h1>
+          <p class="meta"><strong>Хүчин төгөлдөр болсон огноо:</strong> <span class="ph">[ОООО.СС.ӨӨ]</span> · <strong>Сүүлд шинэчилсэн:</strong> <span class="ph">[ОООО.СС.ӨӨ]</span></p>
+        </div>
+        <div data-lang="en" lang="en">
+          <span class="eyebrow">Draft</span>
+          <h1>Privacy Policy</h1>
+          <p class="meta"><strong>Effective date:</strong> <span class="ph">[DD Month YYYY]</span> · <strong>Last updated:</strong> <span class="ph">[DD Month YYYY]</span></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Table of contents">
+      <div data-lang="mn" lang="mn">
+        <h2>Агуулга</h2>
+        <ol>
+          <li><a href="#mn-1">Бидний тухай</a></li>
+          <li><a href="#mn-2">Товч агуулга</a></li>
+          <li><a href="#mn-3">Таны төхөөрөмж дээр хадгалагдах мэдээлэл</a></li>
+          <li><a href="#mn-4">Автоматаар цуглуулах мэдээлэл (Firebase Analytics)</a></li>
+          <li><a href="#mn-5">Push мэдэгдэл (Firebase Cloud Messaging)</a></li>
+          <li><a href="#mn-6">Мэдээллийг ашиглах зорилго ба үндэслэл</a></li>
+          <li><a href="#mn-7">Мэдээллийг хэнтэй хуваалцах</a></li>
+          <li><a href="#mn-8">Монгол Улсаас гадагш дамжуулах</a></li>
+          <li><a href="#mn-9">Хадгалах хугацаа</a></li>
+          <li><a href="#mn-10">Таны эрх</a></li>
+          <li><a href="#mn-11">Мэдээллийн аюулгүй байдал</a></li>
+          <li><a href="#mn-12">Хүүхдийн нууцлал</a></li>
+          <li><a href="#mn-13">Ирээдүйн боломжууд</a></li>
+          <li><a href="#mn-14">Энэхүү бодлогод өөрчлөлт оруулах</a></li>
+          <li><a href="#mn-15">Холбоо барих</a></li>
+        </ol>
+      </div>
+      <div data-lang="en" lang="en">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#en-1">Who we are</a></li>
+          <li><a href="#en-2">Summary</a></li>
+          <li><a href="#en-3">Information stored on your device</a></li>
+          <li><a href="#en-4">Information collected automatically (Firebase Analytics)</a></li>
+          <li><a href="#en-5">Push notifications (Firebase Cloud Messaging)</a></li>
+          <li><a href="#en-6">Why we use information and our legal basis</a></li>
+          <li><a href="#en-7">Who we share information with</a></li>
+          <li><a href="#en-8">Transfers outside Mongolia</a></li>
+          <li><a href="#en-9">How long we keep information</a></li>
+          <li><a href="#en-10">Your rights</a></li>
+          <li><a href="#en-11">Security</a></li>
+          <li><a href="#en-12">Children's privacy</a></li>
+          <li><a href="#en-13">Future features</a></li>
+          <li><a href="#en-14">Changes to this policy</a></li>
+          <li><a href="#en-15">Contact us</a></li>
+        </ol>
+      </div>
+    </nav>
+
+    <main id="main" class="content">
+      <!-- ===================== МОНГОЛ ===================== -->
+      <article data-lang="mn" lang="mn">
+        <p class="notice"><strong>Төсөл:</strong> <span class="ph">[Дөрвөлжин хаалтан]</span> доторх зүйлсийг нийтлэхээс өмнө бөглөнө. Нийтлэхээс өмнө Монгол Улсын хуульчаар хянуулна уу.</p>
+
+        <section id="mn-1">
+          <h2><span class="num">1</span> Бидний тухай</h2>
+          <p>Энэхүү Нууцлалын бодлого ("Бодлого") нь Сагсмаа гар утасны аппликейшн ("Сагсмаа", "Апп")-ыг ашиглах үед ямар мэдээлэл цуглуулж, хэрхэн ашиглаж, хадгалж, хамгаалдаг болон таны эрхийг тайлбарлана.</p>
+          <p>Таны мэдээллийг Монгол Улсад <span class="ph">[регистрийн дугаар]</span> дугаартай бүртгэлтэй, <span class="ph">[хаяг]</span>, Улаанбаатар хотод байрлах <span class="ph">[Компанийн албан ёсны нэр]</span> ("бид") Хүний хувийн мэдээлэл хамгаалах тухай хууль (2021)-д нийцүүлэн хариуцан боловсруулна.</p>
+          <p>Энэхүү Бодлого нь манай <a href="../" data-keep-lang>Үйлчилгээний нөхцөл</a>-ийн салшгүй хэсэг юм. Бодлого монгол, англи хэлээр байх бөгөөд зөрүү гарвал монгол хэл дээрх хувилбарыг баримтална.</p>
+        </section>
+
+        <section id="mn-2">
+          <h2><span class="num">2</span> Товч агуулга</h2>
+          <ul>
+            <li>Апп бүртгэл, нэвтрэлт шаардахгүй. Бид таны нэр, утасны дугаар, и-мэйл хаягийг асуухгүй.</li>
+            <li>Таны жагсаалт, үнийн мэдээлэл <strong>зөвхөн таны төхөөрөмж дээр</strong> хадгалагдах бөгөөд бидэнд илгээгдэхгүй.</li>
+            <li>Аппыг сайжруулах зорилгоор Firebase Analytics-ээр таныг шууд тодорхойлохгүй ашиглалтын статистик цуглуулна.</li>
+            <li>Та зөвшөөрсөн тохиолдолд Firebase Cloud Messaging-ээр push мэдэгдэл илгээнэ.</li>
+            <li>Бид таны мэдээллийг <strong>худалдахгүй</strong>, зар сурталчилгаанд <strong>ашиглахгүй</strong>.</li>
+          </ul>
+        </section>
+
+        <section id="mn-3">
+          <h2><span class="num">3</span> Таны төхөөрөмж дээр хадгалагдах мэдээлэл</h2>
+          <p>Таны Аппад оруулсан дараах мэдээлэл зөвхөн таны төхөөрөмжийн санах ойд хадгалагдана:</p>
+          <ul>
+            <li>худалдан авалтын жагсаалт, тэдгээрийн нэр, огноо;</li>
+            <li>барааны нэр, тэмдэглэгээ, нэгжийн үнэ, нийт үнэ;</li>
+            <li>сонгосон валют болон Аппын тохиргоо.</li>
+          </ul>
+          <p>Бид энэ мэдээлэлд хандах, харах, сэргээх боломжгүй. Та Аппаас жагсаалтаа устгах, эсвэл Аппыг устгаснаар энэ мэдээллийг бүрмөсөн устгана.</p>
+          <p><span class="ph">[Хэрэв Апп нь үйлдлийн системийн нөөцлөлтийг зөвшөөрдөг бол: Таны төхөөрөмжийн тохиргооноос хамааран энэ мэдээлэл iCloud эсвэл Google-ийн нөөцлөлтөд хамрагдаж болно. Ийм нөөцлөлтийг Apple, Google тус тусын нууцлалын бодлогын дагуу зохицуулна.]</span></p>
+        </section>
+
+        <section id="mn-4">
+          <h2><span class="num">4</span> Автоматаар цуглуулах мэдээлэл (Firebase Analytics)</h2>
+          <p>Сагсмааг хэдэн хүн суулгаж, ашиглаж байгааг ойлгох, Аппыг сайжруулах зорилгоор бид Google LLC-ийн Google Analytics for Firebase үйлчилгээг ашигладаг. Энэ үйлчилгээ дараах мэдээллийг цуглуулна:</p>
+          <ul>
+            <li>Аппыг суулгах үед үүсэх санамсаргүй таних дугаар (app-instance ID);</li>
+            <li>суулгалт, анхны нээлт, Апп нээсэн тоо, сешн болон түүний үргэлжлэх хугацаа;</li>
+            <li>үзсэн дэлгэц, аппын доторх үйлдэл (жишээ нь "жагсаалт үүсгэсэн", "бараа тэмдэглэсэн");</li>
+            <li>төхөөрөмжийн загвар, үйлдлийн систем ба хувилбар, Аппын хувилбар, хэл;</li>
+            <li>далдалсан IP хаягаас тодорхойлсон ойролцоо байршил (улс, хотын түвшинд).</li>
+          </ul>
+          <h3>Бид цуглуулдаггүй мэдээлэл</h3>
+          <ul>
+            <li>таны жагсаалтын агуулга, барааны нэр, үнэ;</li>
+            <li>таны нэр, утасны дугаар, и-мэйл хаяг, харилцагчийн жагсаалт, зураг;</li>
+            <li>таны яг байршил (GPS).</li>
+          </ul>
+          <p><span class="ph">[Зар сурталчилгааны ID-г идэвхгүй болгосон бол: Бид зар сурталчилгааны таних дугаар (IDFA / Android Advertising ID) цуглуулахыг идэвхгүй болгосон.]</span></p>
+        </section>
+
+        <section id="mn-5">
+          <h2><span class="num">5</span> Push мэдэгдэл (Firebase Cloud Messaging)</h2>
+          <p>Танд сануулга, зөвлөгөө, шинэ боломжийн мэдээ, Аппын талаарх чухал мэдэгдэл илгээхийн тулд бид Firebase Cloud Messaging-ийг ашигладаг. Энэ үйлчилгээ таны төхөөрөмжид мэдэгдлийн токен оноох бөгөөд түүгээр зөвхөн мэдэгдэл хүргэнэ.</p>
+          <p>Анх ашиглах үед таны төхөөрөмж мэдэгдэл зөвшөөрөх эсэхийг асуух бөгөөд та татгалзаж болно. Мэдэгдлийг төхөөрөмжийн тохиргоо <span class="ph">[болон Аппын тохиргоо]</span>-оос хэдийд ч унтрааж болно.</p>
+        </section>
+
+        <section id="mn-6">
+          <h2><span class="num">6</span> Мэдээллийг ашиглах зорилго ба үндэслэл</h2>
+          <p>Бид цуглуулсан мэдээллийг зөвхөн дараах зорилгоор ашиглана:</p>
+          <ul>
+            <li>суулгалт, идэвхтэй хэрэглэгчийн тоог тоолох;</li>
+            <li>аль боломжийг илүү ашиглаж байгааг ойлгох, Аппыг сайжруулах;</li>
+            <li>алдаа илрүүлэх, засах, гүйцэтгэлийг сайжруулах;</li>
+            <li>таны зөвшөөрсөн push мэдэгдлийг хүргэх.</li>
+          </ul>
+          <p>Мэдээлэл боловсруулах үндэслэл нь Хүний хувийн мэдээлэл хамгаалах тухай хуулийн дагуу таны өгсөн <strong>зөвшөөрөл</strong> юм. Та зөвшөөрлөө <span class="ph">[Аппын тохиргоонд "Ашиглалтын статистик"-ийг унтраах / Аппыг устгах]</span> болон мэдэгдлийг идэвхгүй болгох замаар хэдийд ч цуцалж болно. Зөвшөөрөл цуцлах нь өмнө нь хийгдсэн боловсруулалтад нөлөөлөхгүй.</p>
+        </section>
+
+        <section id="mn-7">
+          <h2><span class="num">7</span> Мэдээллийг хэнтэй хуваалцах</h2>
+          <p>Бид таны мэдээллийг худалдахгүй, түрээслэхгүй. Мэдээллийг зөвхөн дараах тохиолдолд хуваалцана:</p>
+          <ul>
+            <li><strong>Google LLC (Firebase):</strong> бидний өмнөөс статистик боловсруулах, мэдэгдэл хүргэх үйлчилгээ үзүүлэгч. Дэлгэрэнгүйг <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase-ийн нууцлалын мэдээлэл</a> болон <a href="https://policies.google.com/privacy" rel="noopener">Google-ийн нууцлалын бодлого</a>-оос үзнэ үү.</li>
+            <li><strong>Apple App Store ба Google Play:</strong> Аппыг түгээх үйлчилгээ бөгөөд татаж авалт, апп гацсан тухай мэдээллийг өөрсдийн бодлогын дагуу цуглуулж болно.</li>
+            <li><strong>Төрийн эрх бүхий байгууллага:</strong> Монгол Улсын хуулиар шаардсан тохиолдолд.</li>
+            <li><strong>Бизнесийн өөрчлөлт:</strong> компани нэгдэх, худалдагдах тохиолдолд энэхүү Бодлогын дагуу хамгаалалт хадгалагдах нөхцөлтэйгөөр.</li>
+          </ul>
+        </section>
+
+        <section id="mn-8">
+          <h2><span class="num">8</span> Монгол Улсаас гадагш дамжуулах</h2>
+          <p>Firebase үйлчилгээг Google ажиллуулдаг тул 4, 5 дугаар хэсэгт заасан мэдээлэл Монгол Улсаас гадна, тухайлбал Америкийн Нэгдсэн Улс болон бусад улсад байрлах серверт боловсруулагдаж болно. Google нь өөрийн мэдээлэл боловсруулах нөхцөлийн дагуу мэдээллийг хамгаална. Та Аппыг ашиглахыг зөвшөөрснөөр <span class="ph">[анх нээх үеийн дэлгэц дээр "Зөвшөөрөх" товчийг дарснаар]</span> мэдээллийг ийнхүү гадагш дамжуулахыг зөвшөөрч байна.</p>
+        </section>
+
+        <section id="mn-9">
+          <h2><span class="num">9</span> Хадгалах хугацаа</h2>
+          <ul>
+            <li><strong>Төхөөрөмж дээрх мэдээлэл</strong> таныг устгах эсвэл Аппыг устгах хүртэл хадгалагдана.</li>
+            <li><strong>Статистикийн мэдээлэл</strong> Firebase-д <span class="ph">[2 / 14]</span> сар хадгалагдаж, дараа нь автоматаар устгагдана.</li>
+            <li><strong>Мэдэгдлийн токен</strong> Аппыг устгах эсвэл удаан хугацаанд ашиглаагүй үед хүчингүй болно.</li>
+            <li><strong>Таны бидэнд илгээсэн хүсэлт, захидал</strong> хариу өгч, шийдвэрлэхэд шаардлагатай хугацаанд, хуульд заасан бол түүнээс урт хугацаанд хадгалагдана.</li>
+          </ul>
+        </section>
+
+        <section id="mn-10">
+          <h2><span class="num">10</span> Таны эрх</h2>
+          <p>Хүний хувийн мэдээлэл хамгаалах тухай хуулийн дагуу та дараах эрхтэй:</p>
+          <ul>
+            <li>өөрийн тухай ямар мэдээлэл боловсруулж байгааг мэдэх, хуулбар авах;</li>
+            <li>буруу мэдээллийг засуулах;</li>
+            <li>мэдээллээ устгуулах;</li>
+            <li>өгсөн зөвшөөрлөө хэдийд ч цуцлах;</li>
+            <li>эрх зөрчигдсөн гэж үзвэл <span class="ph">[эрх бүхий байгууллага, жишээ нь Монгол Улсын Хүний эрхийн үндэсний комисс]</span>-д гомдол гаргах.</li>
+          </ul>
+          <p>Бид таныг нэр, и-мэйлээр нь таних боломжгүй тул статистикийн мэдээллийг устгуулах хүсэлт гаргахдаа Аппын <span class="ph">[Тохиргоо → Аппын тухай]</span> хэсэгт харагдах таних дугаараа ирүүлнэ үү. Бид хүсэлтэд <span class="ph">[30]</span> хоногийн дотор хариу өгнө.</p>
+        </section>
+
+        <section id="mn-11">
+          <h2><span class="num">11</span> Мэдээллийн аюулгүй байдал</h2>
+          <p>Firebase-д дамжих мэдээлэл шифрлэгдсэн холболтоор (HTTPS/TLS) дамжина. Статистикийн мэдээлэлд манай цөөн тооны эрх бүхий ажилтан л хандана. Гэсэн хэдий ч интернэтээр дамжих, цахимаар хадгалах аливаа арга 100% аюулгүй байх баталгаагүй. Төхөөрөмж дээрх мэдээллийн аюулгүй байдлыг дэлгэцийн түгжээ зэргээр хамгаалах нь таны үүрэг.</p>
+        </section>
+
+        <section id="mn-12">
+          <h2><span class="num">12</span> Хүүхдийн нууцлал</h2>
+          <p>Апп нь нийтэд зориулсан хэрэгсэл бөгөөд <span class="ph">[13]</span>-аас доош насны хүүхдэд чиглээгүй. Бид хүүхдийн хувийн мэдээллийг санаатайгаар цуглуулдаггүй. Хүүхэд таны зөвшөөрөлгүйгээр мэдээлэл өгсөн гэж үзвэл бидэнтэй холбогдоно уу, бид устгана.</p>
+        </section>
+
+        <section id="mn-13">
+          <h2><span class="num">13</span> Ирээдүйн боломжууд</h2>
+          <p>Цаашид бид хэрэглэгчийн бүртгэл, эсвэл барааны үнийг нэрээ нууцлан сайн дураараа хуваалцах зэрэг боломж нэмж магадгүй. Ийм боломж <strong>сонголттой бөгөөд анхдагчаар унтраалттай</strong> байна. Нэвтрүүлэхээс өмнө бид энэхүү Бодлогыг шинэчилж, таны зөвшөөрлийг тусад нь авна.</p>
+        </section>
+
+        <section id="mn-14">
+          <h2><span class="num">14</span> Энэхүү бодлогод өөрчлөлт оруулах</h2>
+          <p>Бид энэхүү Бодлогыг үе үе шинэчилж болно. Шинэчилсэн Бодлогыг энэ хуудсанд нийтэлж, "Сүүлд шинэчилсэн" огноог өөрчилнө. Өөрчлөлт томоохон эсвэл шинэ зөвшөөрөл шаардах бол хүчин төгөлдөр болохоос өмнө Аппаар дамжуулан танд мэдэгдэнэ.</p>
+        </section>
+
+        <section id="mn-15">
+          <h2><span class="num">15</span> Холбоо барих</h2>
+          <p>Нууцлалтай холбоотой асуулт, мэдээлэл устгуулах хүсэлтээ дараах хаягаар илгээнэ үү:</p>
+          <ul>
+            <li><strong>И-мэйл:</strong> <span class="ph">[холбоо барих и-мэйл]</span></li>
+            <li><strong>Facebook:</strong> <span class="ph">[Сагсмаа Facebook хуудасны холбоос]</span></li>
+            <li><strong>Хаяг:</strong> <span class="ph">[хаяг]</span>, Улаанбаатар, Монгол Улс</li>
+          </ul>
+        </section>
+
+        <a class="back-to-top" href="#top">↑ Дээш буцах</a>
+      </article>
+
+      <!-- ===================== ENGLISH ===================== -->
+      <article data-lang="en" lang="en">
+        <p class="notice"><strong>Draft status:</strong> Items in <span class="ph">[square brackets]</span> are placeholders to fill in before publishing. This draft is not legal advice; have it reviewed by a Mongolian lawyer before release.</p>
+
+        <section id="en-1">
+          <h2><span class="num">1</span> Who we are</h2>
+          <p>This Privacy Policy ("Policy") explains what information the Sagsmaa mobile application ("Sagsmaa", "the App") collects, how it is used, stored and protected, and what rights you have.</p>
+          <p>Your information is handled by <span class="ph">[Company legal name]</span>, registered in Mongolia under registration number <span class="ph">[number]</span>, with its address at <span class="ph">[address]</span>, Ulaanbaatar, Mongolia ("we", "us", "our"), in line with the Law of Mongolia on Personal Data Protection (2021).</p>
+          <p>This Policy forms part of our <a href="../" data-keep-lang>Terms and Conditions</a>. It is available in Mongolian and English; if the two versions differ, the Mongolian version prevails.</p>
+        </section>
+
+        <section id="en-2">
+          <h2><span class="num">2</span> Summary</h2>
+          <ul>
+            <li>The App does not require an account or login. We do not ask for your name, phone number or email address.</li>
+            <li>Your lists and prices are stored <strong>only on your device</strong> and are never sent to us.</li>
+            <li>We collect usage statistics that do not directly identify you, through Firebase Analytics, to improve the App.</li>
+            <li>If you allow it, we send push notifications through Firebase Cloud Messaging.</li>
+            <li>We <strong>do not sell</strong> your information and <strong>do not use it</strong> for advertising.</li>
+          </ul>
+        </section>
+
+        <section id="en-3">
+          <h2><span class="num">3</span> Information stored on your device</h2>
+          <p>The following information you enter in the App is stored only in your device's storage:</p>
+          <ul>
+            <li>your shopping lists, with their names and dates;</li>
+            <li>item names, check marks, unit prices and total prices;</li>
+            <li>your chosen currency and App settings.</li>
+          </ul>
+          <p>We cannot access, view or recover this information. You can delete it permanently by deleting lists in the App or by uninstalling the App.</p>
+          <p><span class="ph">[If the App allows operating-system backups: Depending on your device settings, this information may be included in iCloud or Google backups. Those backups are governed by Apple's and Google's own privacy policies.]</span></p>
+        </section>
+
+        <section id="en-4">
+          <h2><span class="num">4</span> Information collected automatically (Firebase Analytics)</h2>
+          <p>To understand how many people install and use Sagsmaa, and to improve the App, we use Google Analytics for Firebase, a service provided by Google LLC. It collects:</p>
+          <ul>
+            <li>a random app-instance identifier created when the App is installed;</li>
+            <li>installs, first launches, app opens, sessions and session length;</li>
+            <li>screens viewed and in-app events (for example, "list created" or "item checked");</li>
+            <li>device model, operating system and version, App version, and language;</li>
+            <li>approximate location (country/city level) derived from a masked IP address.</li>
+          </ul>
+          <h3>What we do not collect</h3>
+          <ul>
+            <li>the contents of your lists, your item names or your prices;</li>
+            <li>your name, phone number, email address, contacts or photos;</li>
+            <li>your precise (GPS) location.</li>
+          </ul>
+          <p><span class="ph">[If the advertising ID is disabled in the build: We have disabled the collection of the advertising identifier (IDFA / Android Advertising ID).]</span></p>
+        </section>
+
+        <section id="en-5">
+          <h2><span class="num">5</span> Push notifications (Firebase Cloud Messaging)</h2>
+          <p>We use Firebase Cloud Messaging to send you reminders, tips, news about new features and important notices about the App. It assigns your device a notification token, which is used only to deliver notifications.</p>
+          <p>On first use, your device asks whether you allow notifications, and you can refuse. You can turn notifications off at any time in your device settings <span class="ph">[and in the App's settings]</span>.</p>
+        </section>
+
+        <section id="en-6">
+          <h2><span class="num">6</span> Why we use information and our legal basis</h2>
+          <p>We use the information we collect only to:</p>
+          <ul>
+            <li>count installs and active users;</li>
+            <li>understand which features are used, and improve the App;</li>
+            <li>find and fix bugs and improve performance;</li>
+            <li>deliver the push notifications you have allowed.</li>
+          </ul>
+          <p>Our legal basis is the <strong>consent</strong> you give under the Law on Personal Data Protection. You can withdraw consent at any time by <span class="ph">[turning off "Usage analytics" in the App's settings / uninstalling the App]</span> and by disabling notifications. Withdrawing consent does not affect processing that took place before it.</p>
+        </section>
+
+        <section id="en-7">
+          <h2><span class="num">7</span> Who we share information with</h2>
+          <p>We do not sell or rent your information. We share it only with:</p>
+          <ul>
+            <li><strong>Google LLC (Firebase):</strong> our service provider that processes analytics and delivers notifications on our behalf. See <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase's privacy information</a> and <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</li>
+            <li><strong>Apple App Store and Google Play:</strong> the stores that distribute the App, which may collect download and crash information under their own policies.</li>
+            <li><strong>Public authorities:</strong> when required by Mongolian law.</li>
+            <li><strong>Business changes:</strong> in a merger or acquisition, provided the information stays protected as described in this Policy.</li>
+          </ul>
+        </section>
+
+        <section id="en-8">
+          <h2><span class="num">8</span> Transfers outside Mongolia</h2>
+          <p>Firebase is operated by Google, so the information described in sections 4 and 5 may be processed on servers outside Mongolia, including in the United States and other countries. Google protects it under its data processing terms. By agreeing to use the App <span class="ph">[by tapping "Agree" on the first-launch screen]</span>, you consent to this transfer.</p>
+        </section>
+
+        <section id="en-9">
+          <h2><span class="num">9</span> How long we keep information</h2>
+          <ul>
+            <li><strong>Data on your device</strong> stays there until you delete it or uninstall the App.</li>
+            <li><strong>Analytics data</strong> is kept by Firebase for <span class="ph">[2 / 14]</span> months, then deleted automatically.</li>
+            <li><strong>Notification tokens</strong> become invalid when you uninstall the App or after a long period of inactivity.</li>
+            <li><strong>Requests and messages you send us</strong> are kept as long as needed to respond and resolve them, or longer if the law requires.</li>
+          </ul>
+        </section>
+
+        <section id="en-10">
+          <h2><span class="num">10</span> Your rights</h2>
+          <p>Under the Law on Personal Data Protection, you have the right to:</p>
+          <ul>
+            <li>know what information about you we process, and get a copy;</li>
+            <li>have inaccurate information corrected;</li>
+            <li>have your information deleted;</li>
+            <li>withdraw your consent at any time;</li>
+            <li>complain to <span class="ph">[the competent authority, e.g. the National Human Rights Commission of Mongolia]</span> if you believe your rights have been breached.</li>
+          </ul>
+          <p>Because we cannot identify you by name or email, please include the identifier shown in the App under <span class="ph">[Settings → About]</span> when asking us to delete analytics data. We will respond within <span class="ph">[30]</span> days.</p>
+        </section>
+
+        <section id="en-11">
+          <h2><span class="num">11</span> Security</h2>
+          <p>Data sent to Firebase travels over encrypted connections (HTTPS/TLS). Only a small number of our authorised staff can access analytics data. No method of transmission or electronic storage is 100% secure, however. Protecting the data on your device, for example with a screen lock, is your responsibility.</p>
+        </section>
+
+        <section id="en-12">
+          <h2><span class="num">12</span> Children's privacy</h2>
+          <p>The App is a general-audience tool and is not directed at children under <span class="ph">[13]</span>. We do not knowingly collect personal information from children. If you believe a child has provided information without your consent, contact us and we will delete it.</p>
+        </section>
+
+        <section id="en-13">
+          <h2><span class="num">13</span> Future features</h2>
+          <p>We may later add accounts, or a way to share item prices anonymously and voluntarily. Any such feature will be <strong>optional and off by default</strong>. Before it becomes available, we will update this Policy and ask for your consent separately.</p>
+        </section>
+
+        <section id="en-14">
+          <h2><span class="num">14</span> Changes to this policy</h2>
+          <p>We may update this Policy from time to time. We will post the updated Policy on this page and update the "Last updated" date. Where changes are significant or require new consent, we will notify you in the App before they take effect.</p>
+        </section>
+
+        <section id="en-15">
+          <h2><span class="num">15</span> Contact us</h2>
+          <p>Send privacy questions and data deletion requests to:</p>
+          <ul>
+            <li><strong>Email:</strong> <span class="ph">[contact email]</span></li>
+            <li><strong>Facebook:</strong> <span class="ph">[Sagsmaa Facebook page URL]</span></li>
+            <li><strong>Address:</strong> <span class="ph">[address]</span>, Ulaanbaatar, Mongolia</li>
+          </ul>
+        </section>
+
+        <a class="back-to-top" href="#top">↑ Back to top</a>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="../assets/img/sagsmaa-logo-horizontal-light-text.svg" alt="Sagsmaa" width="136" height="36">
+      <nav class="footer-links" aria-label="Legal">
+        <a href="../" data-keep-lang><span data-lang="mn">Үйлчилгээний нөхцөл</span><span data-lang="en">Terms and Conditions</span></a>
+        <a href="./"><span data-lang="mn">Нууцлалын бодлого</span><span data-lang="en">Privacy Policy</span></a>
+      </nav>
+      <p>© <span id="year">2026</span> <span class="ph">[Company legal name]</span></p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>
