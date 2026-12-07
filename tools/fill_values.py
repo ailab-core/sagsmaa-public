@@ -11,6 +11,7 @@ import sys
 
 TERMS_URL = "https://ailab-core.github.io/sagsmaa-public/"
 EMAIL = '<a href="mailto:info@ailab.mn">info@ailab.mn</a>'
+FACEBOOK = '<a href="https://www.facebook.com/sagsmaa" rel="noopener">facebook.com/sagsmaa</a>'
 PHONE = '<a href="tel:+97677772210">+976 7777-2210</a>'
 
 # Exact placeholder text (with brackets) -> replacement HTML.
@@ -24,6 +25,9 @@ VALUES = {
     # Contact
     "[contact email]": EMAIL,
     "[холбоо барих и-мэйл]": EMAIL,
+    # Social
+    "[Sagsmaa Facebook page URL]": FACEBOOK,
+    "[Сагсмаа Facebook хуудасны холбоос]": FACEBOOK,
     # This site
     "[terms URL]": f'<a href="{TERMS_URL}">{TERMS_URL}</a>',
     "[нөхцөлийн холбоос]": f'<a href="{TERMS_URL}">{TERMS_URL}</a>',
