@@ -34,6 +34,10 @@ VALUES = {
     "[13]": "13",
     "[2 / 14]": "14",
     "[30]": "30",
+    # Consent is withdrawn by uninstalling the App
+    '[Аппын тохиргоонд "Ашиглалтын статистик"-ийг унтраах / Аппыг устгах]': "Аппыг устгах",
+    '[turning off "Usage analytics" in the App\'s settings / uninstalling the App]': "uninstalling the App",
+    # No separate supervisory authority: complaints go to the courts
     # Social
     "[Sagsmaa Facebook page URL]": FACEBOOK,
     "[Сагсмаа Facebook хуудасны холбоос]": FACEBOOK,
@@ -80,6 +84,15 @@ def fill(html):
         html = html.replace(old, new)
     # Remove whole paragraphs marked DROP_P above, and draft notices.
     html = re.sub(r"[ \t]*(<p>)?DROP_P.*?</p>\n?", "", html, flags=re.S)
+    # No first-launch "Agree" screen: drop that phrase.
+    html = re.sub(r' <span class="ph">\[(анх нээх үеийн дэлгэц|and tapping "Agree"|by tapping "Agree")[^\]]*\]</span>', "", html)
+    # No separate supervisory authority: complaints go to the courts.
+    html = html.replace(
+        'эрх зөрчигдсөн гэж үзвэл <span class="ph">[эрх бүхий байгууллага, жишээ нь Монгол Улсын Хүний эрхийн үндэсний комисс]</span>-д гомдол гаргах.',
+        "эрх зөрчигдсөн гэж үзвэл Монгол Улсын шүүхэд хандах.")
+    html = html.replace(
+        'complain to <span class="ph">[the competent authority, e.g. the National Human Rights Commission of Mongolia]</span> if you believe your rights have been breached.',
+        "go to the courts of Mongolia if you believe your rights have been breached.")
     # Advertising-ID sentence inside a longer Terms paragraph.
     html = re.sub(r' <span class="ph">\[(Зар сурталчилгааны ID-г|If the advertising ID)[^\]]*\]</span>', "", html)
     html = re.sub(r'[ \t]*<p class="notice">.*?</p>\n?', "", html, flags=re.S)
