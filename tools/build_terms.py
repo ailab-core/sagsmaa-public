@@ -64,6 +64,19 @@ TEXT_EDITS = [
 ]
 
 
+# Android build declares the AD_ID permission (Play Console Advertising ID = yes):
+# list the advertising ID after the last item of the analytics list.
+AD_ID_ITEMS = {
+    "далдалсан IP хаягаас тодорхойлсон ойролцоо байршил (улс, хотын түвшинд).":
+        "Android төхөөрөмж дээр, таны тохиргоо зөвшөөрсөн тохиолдолд Google-ийн зар сурталчилгааны "
+        "таних дугаар (Advertising ID). Үүнийг зөвхөн статистикийн зорилгоор ашиглах бөгөөд та "
+        "төхөөрөмжийнхөө тохиргооноос хэдийд ч шинэчлэх, устгах боломжтой.",
+    "approximate location (country/city level) derived from a masked IP address.":
+        "on Android, if your device settings allow it, the Google Advertising ID. It is used for "
+        "analytics only, and you can reset or delete it at any time in your device settings.",
+}
+
+
 def apply_edits(items):
     out, dropping, n = [], False, 0
     for style, is_list, text in items:
@@ -81,6 +94,10 @@ def apply_edits(items):
             continue
         for pattern, repl in TEXT_EDITS:
             text = re.sub(pattern, repl, text)
+        if is_list and text in AD_ID_ITEMS:
+            out.append((style, is_list, text[:-1] + ";"))
+            out.append((style, is_list, AD_ID_ITEMS[text]))
+            continue
         out.append((style, is_list, text))
     return out
 

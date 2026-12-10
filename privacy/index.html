@@ -149,8 +149,12 @@
             <li>суулгалт, анхны нээлт, Апп нээсэн тоо, сешн болон түүний үргэлжлэх хугацаа;</li>
             <li>үзсэн дэлгэц, аппын доторх үйлдэл (жишээ нь "жагсаалт үүсгэсэн", "бараа тэмдэглэсэн");</li>
             <li>төхөөрөмжийн загвар, үйлдлийн систем ба хувилбар, Аппын хувилбар, хэл;</li>
-            <li>далдалсан IP хаягаас тодорхойлсон ойролцоо байршил (улс, хотын түвшинд).</li>
+            <li>далдалсан IP хаягаас тодорхойлсон ойролцоо байршил (улс, хотын түвшинд);</li>
+            <li>Android төхөөрөмж дээр Google-ийн зар сурталчилгааны таних дугаар (Advertising ID), доор тайлбарласны дагуу.</li>
           </ul>
+          <h3>Зар сурталчилгааны таних дугаар (Advertising ID)</h3>
+          <p>Android төхөөрөмж дээр, таны тохиргоо зөвшөөрсөн тохиолдолд Firebase Analytics нь Google-ийн зар сурталчилгааны таних дугаарыг уншиж болно. Бид үүнийг <strong>зөвхөн статистикийн зорилгоор</strong>, тухайлбал давхардаагүй хэрэглэгчийн тоог тоолох, Аппыг хэрхэн ашиглаж байгааг ойлгоход ашиглана. Бид үүгээр зар сурталчилгаа үзүүлэхгүй, таныг тодорхойлох зорилгоор бусад мэдээлэлтэй нэгтгэхгүй, зар сурталчлагчидтай хуваалцахгүй.</p>
+          <p>Та зар сурталчилгааны таних дугаараа төхөөрөмжийн тохиргооноос (төхөөрөмжөөс хамааран Тохиргоо → Google → Зар сурталчилгаа, эсвэл Тохиргоо → Нууцлал → Зар сурталчилгаа) хэдийд ч шинэчлэх, устгах боломжтой. iOS дээр Апп таныг хянах зөвшөөрөл (App Tracking Transparency) хүсдэггүй тул iOS-ийн зар сурталчилгааны таних дугаар (IDFA)-т хандахгүй.</p>
           <h3>Бид цуглуулдаггүй мэдээлэл</h3>
           <ul>
             <li>таны жагсаалтын агуулга, барааны нэр, үнэ;</li>
@@ -290,8 +294,12 @@
             <li>installs, first launches, app opens, sessions and session length;</li>
             <li>screens viewed and in-app events (for example, "list created" or "item checked");</li>
             <li>device model, operating system and version, App version, and language;</li>
-            <li>approximate location (country/city level) derived from a masked IP address.</li>
+            <li>approximate location (country/city level) derived from a masked IP address;</li>
+            <li>on Android, the Google Advertising ID, as explained below.</li>
           </ul>
+          <h3>Advertising ID</h3>
+          <p>On Android, if your device settings allow it, Firebase Analytics may read your device's Google Advertising ID. We use it <strong>for analytics only</strong>, for example to count unique users and understand how the App is used. We do not use it to show ads, do not combine it with other information to identify you, and do not share it with advertisers.</p>
+          <p>You can reset or delete your advertising ID at any time in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on your device). On iOS, the App does not ask for tracking permission (App Tracking Transparency), so it does not access the iOS advertising identifier (IDFA).</p>
           <h3>What we do not collect</h3>
           <ul>
             <li>the contents of your lists, your item names or your prices;</li>
