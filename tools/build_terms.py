@@ -56,6 +56,11 @@ TEXT_EDITS = [
     (r"\s*\[Once price sharing exists:\].*?for reference only\.", ""),
     (r"хэрэглэгчийн эрх, үнэ хуваалцах зэрэг", "хэрэглэгчийн эрх зэрэг"),
     (r"when we add accounts, price sharing or other features", "when we add accounts or other features"),
+    # The App does not show its app-instance ID, so users cannot quote it.
+    (r"^Таны app-instance ID-тай холбогдох статистикийн мэдээллийг устгуулахыг хүсвэл (.*)-ээр бидэнд хандана уу\.$",
+     r"Статистикийн мэдээллийн талаар асуух, устгуулах хүсэлт гаргах бол \1-ээр бидэнд хандана уу. Ийм хүсэлтийг хэрхэн шийдвэрлэхийг Нууцлалын бодлогод тайлбарласан."),
+    (r"^You can ask us to delete analytics data linked to your app-instance identifier by contacting us at (.*)\.$",
+     r"To ask about or request deletion of analytics data, contact us at \1. Our Privacy Policy explains how we handle these requests."),
 ]
 
 

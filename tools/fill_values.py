@@ -25,6 +25,15 @@ VALUES = {
     # Contact
     "[contact email]": EMAIL,
     "[холбоо барих и-мэйл]": EMAIL,
+    # Dates (last updated; there is no separate effective date)
+    "[ОООО.СС.ӨӨ]": "2026.12.10",
+    "[DD Month YYYY]": "10 December 2026",
+    # App behaviour
+    "[болон Аппын тохиргоо]": "болон Аппын тохиргоо",
+    "[and in the App's settings]": "and in the App's settings",
+    "[13]": "13",
+    "[2 / 14]": "14",
+    "[30]": "30",
     # Social
     "[Sagsmaa Facebook page URL]": FACEBOOK,
     "[Сагсмаа Facebook хуудасны холбоос]": FACEBOOK,
@@ -35,6 +44,21 @@ VALUES = {
 
 # Raw text edits, applied before VALUES.
 EDITS = [
+    # Published version: no draft labels or draft notices.
+    ('<span class="eyebrow">Төсөл</span>\n', ""),
+    ('<span class="eyebrow">Draft</span>\n', ""),
+    # No fixed effective date: show only "Last updated".
+    ('<strong>Хүчин төгөлдөр болсон огноо:</strong> <span class="ph">[ОООО.СС.ӨӨ]</span> · ', ""),
+    ('<strong>Effective date:</strong> <span class="ph">[DD Month YYYY]</span> · ', ""),
+    # Optional sentences the app does not need: advertising ID (not collected
+    # at all, so the "disabled" note is dropped) and OS backups (not used).
+    ('<p><span class="ph">[Зар сурталчилгааны ID-г', "DROP_P"),
+    ('<p><span class="ph">[If the advertising ID', "DROP_P"),
+    ('<p><span class="ph">[Хэрэв Апп нь үйлдлийн системийн нөөцлөлтийг', "DROP_P"),
+    ('<p><span class="ph">[If the App allows operating-system backups', "DROP_P"),
+    # Disputes: courts only.
+    (' <span class="ph">[эсвэл: Монголын Олон Улсын болон Үндэсний Арбитрын Төвөөр]</span>', ""),
+    (' <span class="ph">[or: by arbitration at the Mongolian International and National Arbitration Center]</span>', ""),
     # No registration number on the pages: drop it from the "who we are" sentences.
     ('Монгол Улсад <span class="ph">[регистрийн дугаар]</span> дугаартай бүртгэлтэй',
      "Монгол Улсад бүртгэлтэй"),
@@ -54,6 +78,11 @@ PHONE_ROWS = {
 def fill(html):
     for old, new in EDITS:
         html = html.replace(old, new)
+    # Remove whole paragraphs marked DROP_P above, and draft notices.
+    html = re.sub(r"[ \t]*(<p>)?DROP_P.*?</p>\n?", "", html, flags=re.S)
+    # Advertising-ID sentence inside a longer Terms paragraph.
+    html = re.sub(r' <span class="ph">\[(Зар сурталчилгааны ID-г|If the advertising ID)[^\]]*\]</span>', "", html)
+    html = re.sub(r'[ \t]*<p class="notice">.*?</p>\n?', "", html, flags=re.S)
     for key, value in VALUES.items():
         html = html.replace(f'<span class="ph">{key}</span>', value)
     # Add a phone row after each contact-list email row (once).
